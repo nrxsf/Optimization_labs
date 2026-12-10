@@ -40,7 +40,7 @@ From-scratch implementation of Gaussian Process **Bayesian Optimization** (`Baye
 │   ├── bee_swarm.py        # Artificial Bee Colony implementation
 │   ├── genetic.py          # Genetic Algorithm implementation
 │   └── main.py             # Benchmark runner & coverage visualization
-└── final/                    # Bayesian Optimization course project
+└── final/                  # Bayesian Optimization course project
     ├── bayesian_opt.py     # Gaussian Process & acquisition functions
     ├── benchmarks.py       # Test functions (Ackley, Rosenbrock, Schwefel, Needle)
     └── main.py             # Experiment runner & 3D/2D surrogate plots
