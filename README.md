@@ -1,6 +1,6 @@
 # Optimization Methods
 
-University coursework for the **Optimization Methods** course, implemented in Python.
+University lab works for the **Optimization Methods** course, implemented in Python.
 
 ## Repository Contents
 
